@@ -1,0 +1,7 @@
+{
+  "name": "Pashu ",
+  "description": "An AI-powered application for cattle and buffalo breed recognition. It provides breed information, health status, medical advice, and relevant government schemes. The app includes an interactive dashboard and multilingual support with text-to-speech functionality.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
